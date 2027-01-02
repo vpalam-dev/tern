@@ -19,6 +19,10 @@ versions (`src/changelog.rs`).
 
 - The theme list in omp’s `/settings` flickered as you moved the pointer between themes
 
+#### Windows
+
+- Files, Git status, themes and plugins did not notice a file edited in place
+
 ## 1.1.0
 
 ### Added
